@@ -83,7 +83,7 @@ export default function Home() {
               }`}
               style={{ animationDelay: "0s" }}
             >
-              Welcome to Aldamia's
+              Welcome to Abiera's
             </h1>
             <p
               className={`text-xl md:text-2xl text-accent mb-8 ${isVisible ? "animate-fade-in-up" : "opacity-0"}`}
