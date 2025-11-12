@@ -13,7 +13,7 @@ export default function Navbar() {
           <div className="w-8 h-8 bg-accent rounded-lg flex items-center justify-center">
             <span className="text-primary font-bold text-lg">A</span>
           </div>
-          <span className="font-bold text-xl text-accent hidden sm:inline">Aldamia's Boutique</span>
+          <span className="font-bold text-xl text-accent hidden sm:inline">Abiera's Boutique</span>
         </Link>
 
         {/* Desktop Menu */}
